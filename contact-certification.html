@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact and certification</title>
+<style>
+  body { margin: 0; background: #0c1017; font-family: "Segoe UI", Arial, sans-serif; color: #f5f7fb; }
+
+  .cc-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    max-width: 1225px;
+    margin: 0 auto;
+    padding: 60px 24px;
+    align-items: start;
+  }
+  .cc-column { display: flex; flex-direction: column; height: 100%; }
+  .cc-label {
+    margin: 0 0 16px;
+    color: #7ea6ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .cc-column h2 { margin: 0 0 20px; font-size: 46px; line-height: 1.08; letter-spacing: -1.5px; }
+  .cc-intro { margin: 0 0 24px; color: #9ba6b8; font-size: 14px; line-height: 1.7; min-height: 48px; }
+  .cc-card {
+    flex: 1;
+    background: #151925;
+    border: 1px solid #2a3040;
+    border-radius: 16px;
+    padding: 24px 22px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .cc-card h3 { margin: 16px 0; font-size: 17px; }
+  .cc-muted { color: #9ba6b8; }
+  .cc-card a { color: #9cc2ff; text-decoration: none; overflow-wrap: anywhere; }
+  .cc-card a:hover, .cc-card a:focus-visible { text-decoration: underline; }
+  .cc-card ul { margin: 0; padding-left: 36px; }
+
+  @media (max-width: 850px) {
+    .cc-section { grid-template-columns: 1fr; gap: 48px; }
+    .cc-column h2 { font-size: 34px; }
+    .cc-intro { min-height: 0; }
+  }
+</style>
+</head>
+<body>
+
+<section class="cc-section" id="contact">
+
+  <!-- Left: contact -->
+  <div class="cc-column">
+    <p class="cc-label">Contact</p>
+    <h2>Let’s talk about<br>the right opportunity.</h2>
+    <p class="cc-intro">For HR, employee relations, customer accounts or administrative operations opportunities, feel free to get in touch.</p>
+    <div class="cc-card">
+      <h3>Contact details</h3>
+      <p class="cc-muted">Based in Riyadh, Saudi Arabia.</p>
+      <p>✉ <a href="mailto:mohamedasghan@outlook.com">mohamedasghan@outlook.com</a></p>
+      <p>☎ <a href="tel:+966539513607">+966 539 513 607</a></p>
+      <p>Also available: <a href="tel:+918825816884">+91 88258 16884</a></p>
+    </div>
+  </div>
+
+  <!-- Right: certification -->
+  <div class="cc-column" id="certification">
+    <p class="cc-label">Certification</p>
+    <h2>Validated skills.<br>Continuous growth.</h2>
+    <p class="cc-intro">Training in Microsoft Office and cloud basics.</p>
+    <div class="cc-card">
+      <h3>Fundamentals of Microsoft</h3>
+      <p class="cc-muted">Naan Mudhalvan.</p>
+      <ul>
+        <li>Microsoft Word, Excel, PowerPoint &amp; Outlook</li>
+        <li>Basic Excel formulas and data handling</li>
+        <li>Cloud basics (OneDrive, Microsoft 365)</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
